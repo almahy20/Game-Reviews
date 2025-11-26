@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cedarville+Cursive&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="lear">
+      <span class="loader"></span>
+    </div>
+    <img src="./img/imgi_1_wraper.png" class="w-100 imging" alt="" />
+    <div class="container">
+      <!-- <div class="nav d-flex justify-content-between">
+        <div class="logo">
+          <img src="" alt="" />
+          <h3>Game Reviews</h3>
+        </div>
+        <ul class="d-flex">
+          <li><a href="#">mmorpg</a></li>
+          <li><a href="#">mmorpg</a></li>
+          <li><a href="#">mmorpg</a></li>
+          <li><a href="#">mmorpg</a></li>
+          <li><a href="#">mmorpg</a></li>
+        </ul>
+      </div> -->
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <img src="./img/imgi_2_logo-sm.png" alt="" width="40" class="mx-2" />
+          <a class="navbar-brand text-white" href="#"> Game Reviews </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto me-md-4">
+              <li class="nav-item">
+                <a
+                  class="nav-link active text-white text-center"
+                  onclick="displayApi('mmorpg')"
+                  aria-current="page"
+                  href="#"
+                  >mmorpg</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link text-white text-center"
+                  onclick="displayApi('shooter')"
+                  href="#"
+                  >shooter</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link text-white text-center"
+                  onclick="displayApi('sailing')"
+                  href="#"
+                  >sailing</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link text-white text-center"
+                  onclick="displayApi('permadeath')"
+                  href="#"
+                  >permadeath</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link text-white text-center"
+                  onclick="displayApi('superhero')"
+                  href="#"
+                  >superhero</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link text-white text-center"
+                  onclick="displayApi('pixel')"
+                  href="#"
+                  >pixel</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <!-- <div class="row">
+        <h3 class="text-white py-3">Details Game</h3>
+        <div class="col-md-4">
+          <img
+            src="./img/imgi_3_thumbnail.jpg"
+            class="w-100 rounded rounded-3"
+            alt=""
+          />
+        </div>
+        <div class="col-md-8">
+          <h3 class="text-white py-2"><span>Title:</span> Pixel Worlds</h3>
+          <h5 class="text-white py-2">
+            <span>Category: </span>
+            <span class="bg-body-secondary p-1 rounded rounded-2 text-black"
+              >MMORPG</span
+            >
+          </h5>
+          <h5 class="text-white py-2">
+            <span>Platform: </span>
+            <span class="bg-body-secondary p-1 rounded rounded-2 text-black"
+              >Windows</span
+            >
+          </h5>
+          <h5 class="text-white py-2">
+            <span>Status: </span>
+            <span class="bg-body-secondary p-1 rounded rounded-2 text-black"
+              >Live</span
+            >
+          </h5>
+          <p class="text-white">
+            Pixel Worlds is a free-to-play, side-scroller MMO sandbox game
+            developed and published by Kukouri Mobile Entertainment. The game is
+            cross-platform and available not only on PC, but also OSX, iOS and
+            Android. In Pixel Worlds, player can build and create any number of
+            worlds, mine, craft, farm, and participate in a player run economy.
+            They can build their own worlds or play in those created by their
+            friends.. There are also a variety of Live Events that take place
+            every few weeks.
+          </p>
+          <button type="button" class="btn btn-outline-warning w-25">
+            Show Game
+          </button>
+        </div>
+      </div> -->
+      <div class="row g-3 justify-content-center" id="display">
+        <!-- <div
+          class="card col-md-3 col-sm-6 text-white rounded rounded-3 p-3 m-3"
+        >
+          <div class="img">
+            <img
+              src="./img/imgi_3_thumbnail.jpg"
+              class="w-100 rounded rounded-3"
+              alt=""
+            />
+          </div>
+          <div
+            class="name d-flex justify-content-between align-items-center m-2"
+          >
+            <h5>Marvel Rivals</h5>
+            <span class="p-1 rounded rounded-3">free</span>
+          </div>
+          <p class="text-center px-2">
+            A,free-to-play,multi-platorm,MMORPG,from,NCSoft,and,Amazon
+          </p>
+          <div class="headr d-flex justify-content-between align-items-center">
+            <span class="p-1 rounded rounded-3">MMORPG</span>
+            <span class="p-1 rounded rounded-3">Windows</span>
+          </div>
+        </div> -->
+      </div>
+    </div>
+
+    <script src="./js/javascript.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
